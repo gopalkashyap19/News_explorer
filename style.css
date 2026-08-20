@@ -1,0 +1,113 @@
+/* General page styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(#fff, #fff); /* soft pink gradient */
+    margin: 0;
+    padding: 40px;
+    color: #2c3e50;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Center the input, label, and button */
+label, input, button, #Loading {
+    display: block;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* Label styling */
+label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+/* Input box */
+input[type="text"] {
+    width: 50%;
+    padding: 12px;
+    border: 2px solid #ff6a88;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #ff99ac;
+    box-shadow: 0 0 8px rgba(255, 153, 172, 0.6);
+}
+
+/* Button styling */
+button {
+    background: linear-gradient(135deg, #ff6a88, #ff99ac);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Loading text */
+#Loading {
+    font-style: italic;
+    color: #e67e22;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* News container */
+#news {
+    margin-top: 40px;
+}
+
+/* News title */
+#news h1 {
+    font-size: 22px;
+    color: #000000;
+    margin-bottom: 8px;
+    font-weight: 700;
+    line-height: 1.4;
+    transition: color 0.3s;
+}
+
+#news h1:hover {
+    color: #9503c5;
+}
+
+/* News description */
+#news p {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 12px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* Read More link */
+#news a {
+    text-decoration: none;
+    color: #2575fc;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#news a:hover {
+    
+    color: #05b505;
+}
